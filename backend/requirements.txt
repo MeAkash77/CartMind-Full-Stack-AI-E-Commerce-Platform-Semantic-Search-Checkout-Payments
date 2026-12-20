@@ -7,3 +7,6 @@ python-dotenv
 python-multipart
 pydantic[email]
 groq
+sentence-transformers
+faiss-cpu
+numpy
